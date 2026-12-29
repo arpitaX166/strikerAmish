@@ -13,7 +13,7 @@ class Engineer:
     def __init__(self):
         self.name = "Ravi Amish"
         self.role = "AI/ML | Data Science | Backend Engineer"
-        self.education = "B.S. in CS & Data Analytics @ IIT Patna"
+        self.education = "B.Tech in CE @ NIT-C"
         self.location = "Patna, India"
         self.interests = [
             "Machine Learning & Statistical Modeling",
