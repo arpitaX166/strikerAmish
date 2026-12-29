@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./header-v8.svg" alt="Ravi Amish — A Yogic, Mystic Coder" width="100%">
+  <img src="./header-v9.svg" alt="Ravi Amish — A Yogic, Mystic Coder" width="100%">
 </div>
 
 <div align="center">
@@ -11,7 +11,7 @@
 <br>
 
 <div align="center">
-  <em>"Born to be a Scientist, forced to be an Engineer."</em>
+  <em>"Loved Physics, became an AI-ML engineer by accident."</em>
 </div>
 
 ---
@@ -112,6 +112,6 @@ class AIMLEngineer:
 
 <div align="center">
 
-<sub>_"Stillness within, rigor in code."_</sub>
+<sub>_"Born to be a Scientist, forced to be an Engineer."_</sub>
 
 </div>
