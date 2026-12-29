@@ -16,70 +16,64 @@
 
 ---
 
-<img align="right" width="330" src="./ravi-mountains-v2.jpg" alt="Ravi Amish coding in the mountains">
+<img align="right" width="320" src="./ravi-mountains-v2.jpg" alt="Ravi Amish coding in the mountains">
 
-### **About Me**
+### About
 
-```python
-class AIMLEngineer:
-    def __init__(self):
-        self.name = "Ravi Amish"
-        self.vibe = "A yogic, mystic coder"
-        self.origin = "Loved Physics, became an AI-ML engineer by accident"
-        self.role = "AI/ML Engineer | Systems & Concurrency"
-        self.email = "raviamish124@gmail.com"
-        self.location = "Patna, India"
-        self.currently = [
-            "Training & serving production ML pipelines",
-            "Deep Learning, NLP & Big Data Analytics",
-            "Benchmarking LLMs & high-throughput APIs",
-            "Diving into C++ & OS Concurrency",
-        ]
-```
+Hi, I'm Ravi. I mostly build backend services in Python, work on ML/evaluation stuff, and spend time figuring out how distributed systems behave when things break.
 
-**Open to high-impact roles & collaborations →** [raviamish124@gmail.com](mailto:raviamish124@gmail.com)
+Currently digging into:
+- Deep Learning, NLP, and Big Data coursework
+- C++ and OS concurrency (threads, locks, race conditions)
+- DSA and probability problems
+
+Email: [raviamish124@gmail.com](mailto:raviamish124@gmail.com)  
+Location: Patna, India
 
 <br clear="both">
 
 ---
 
-### **Featured Work** *(Ranked by Engineering Depth)*
+### Projects
 
-| # | Project | What I Built | Stack |
-| :---: | :--- | :--- | :--- |
-| **01** | **[RailSync](https://github.com/strikerAmish/Rail_Sync)**<br>[Master App](https://main.d12kwrarn1kk70.amplifyapp.com/) · [Field App](https://main.d345g9d6zlrd5r.amplifyapp.com/) | Event-driven cloud coordination layer for Indian Railways (Nagpur Div) across 4 departments — 11-stage FSM, Redis distributed fencing locks, S3 WORM SHA-256 audit ledger. Validated at **500 VUs (2,500 req/min, 185ms P95, 0% errors)** & **184s SIGKILL chaos recovery**. | `FastAPI` `TypeScript` `React` `PostgreSQL` `Redis` `Docker` `Terraform` `AWS` |
-| **02** | **[Tech Journal — 365-Day PWA](https://arpita-tech-news.vercel.app/)**<br>*(Live App · Private Repo)* | Offline-first installable PWA with 365 daily engineering lessons, rolling 3-day MCQ quizzes, **Google OAuth 2.0 (PKCE `S256`)**, Supabase Postgres + **RLS**, VAPID Web Push Edge Functions, server-side **bcrypt RPC**, Admin Portal & strict CSP headers. | `JavaScript` `PWA` `Supabase` `PostgreSQL` `RLS` `Web Push` `Vercel` |
-| **03** | **[NutriCart AI (HackIndia)](https://github.com/strikerAmish/openclaw-hackathon-hackindia-null-void)** | Budget-and-nutrition grocery optimizer combining **0/1 knapsack optimization**, KNN swap recommendations, A–F nutritional grading, and Gemini AI 7-day zero-waste meal planning. | `Python` `Flask` `Gemini API` `Optimization` `Render` |
-| **04** | **[Mintlify Docs (Negentro AI)](https://github.com/strikerAmish/Mintlify-DOcs)**<br>[Live Docs](https://docs-mintlify-eight.vercel.app) | Production documentation portal for `negentro.tech` — audited 940-line bilingual specs and fixed a 63-tool vs. 30-tool MCP server mismatch. | `Mintlify` `Markdown` `MCP` `Vercel` |
-| **05** | **[My Study Dashboard](https://github.com/strikerAmish/moderndashboard)** | Responsive student productivity dashboard with study timer, `localStorage`-persisted task manager, Open-Meteo weather widget, and doughnut-chart analytics. | `JavaScript` `CSS3` `Open-Meteo API` |
+1. **[RailSync](https://github.com/strikerAmish/Rail_Sync)** ([Master App](https://main.d12kwrarn1kk70.amplifyapp.com/) · [Field App](https://main.d345g9d6zlrd5r.amplifyapp.com/))  
+   Team project coordinating maintenance block approvals across Indian Railways departments (Nagpur Division). I handled the cloud/DevOps setup (Docker, Terraform, AWS Amplify/EB), the lock manager (`backend/locking.py`), and load/chaos testing scripts. FastAPI, React/TypeScript, PostgreSQL, Redis.
 
----
+2. **[Tech Journal (365-Day PWA)](https://arpita-tech-news.vercel.app/)** *(live app, repo is private)*  
+   Offline-first web app with daily CS notes, short rolling MCQ quizzes, Google sign-in via Supabase (PKCE + RLS), web push reminders, and a simple admin panel.
 
-### **Experience**
+3. **[NutriCart AI](https://github.com/strikerAmish/openclaw-hackathon-hackindia-null-void)** *(HackIndia)*  
+   Grocery planner that picks food combinations within a budget using knapsack optimization, KNN swaps, and Gemini API for weekly meal ideas. Python, Flask, Render.
 
-**Founder's Office Intern — Negentro AI (Inforavium Technologies Pvt. Ltd.)** · *Aug 2026 – Present · Remote*
-- Benchmarked **PiyAPI** on **LongMemEval-S** (`91.4%–93.6%` accuracy @ `3,828` tokens, ~1/8th baseline budget) and **BEAM-10M** (`80.5%` pass rate).
-- Built a **Node.js burst load-testing harness** (`50–250 RPS`) verifying **`0` 5xx errors** and Free-tier quota enforcement.
-- Audited 940-line bilingual docs, resolved MCP tool-count mismatches, and deployed `negentro.tech` docs on Vercel.
+4. **[Mintlify Docs](https://github.com/strikerAmish/Mintlify-DOcs)** ([live](https://docs-mintlify-eight.vercel.app))  
+   Docs site for `negentro.tech` deployed on Vercel. Audited bilingual markdown pages and fixed mismatched tool counts in the MCP docs.
 
-<sub>**Credentials:** Deloitte Australia Data Analytics Simulation (Forage) · Standard Chartered Credit Analyst Simulation (Forage) · NASSCOM FutureSkills Prime EDA</sub>
+5. **[My Study Dashboard](https://github.com/strikerAmish/moderndashboard)**  
+   Small HTML/CSS/JS dashboard with a study timer, task list (`localStorage`), weather widget, and basic charts.
 
 ---
 
-### **Curated AI/ML Engineer Stack**
+### Work
 
-| Domain | Technologies & Foundations |
-| :--- | :--- |
-| **AI / ML & Stats** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Statistics](https://img.shields.io/badge/Statistics_%26_Prob-1b1530?style=flat-square&color=f59e0b) |
-| **Deep Learning & NLP** *(Core Focus)* | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![NLP](https://img.shields.io/badge/NLP_%26_Transformers-1b1530?style=flat-square&color=fb7185) ![Big Data](https://img.shields.io/badge/Big_Data_Analytics-1b1530?style=flat-square&color=a78bfa) ![LLM Evals](https://img.shields.io/badge/LLM_Evaluation-1b1530?style=flat-square&color=f59e0b) |
-| **MLOps, Data & Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Locust](https://img.shields.io/badge/Locust-00A651?style=flat-square) |
-| **Systems & Core CS** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![OS Concurrency](https://img.shields.io/badge/OS_Concurrency-1b1530?style=flat-square&logo=linux&logoColor=fb7185) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+**Founder's Office Intern, Negentro AI** (Aug 2026 – Present, remote)
+- Ran PiyAPI benchmark evals on LongMemEval-S and BEAM-10M and checked failure cases manually.
+- Wrote a small Node.js load-testing script (50–250 RPS) to verify error rates and free-tier rate limits.
+- Reviewed bilingual docs and deployed the Mintlify docs site on Vercel.
 
-<sub>**Core Technical Foundations:** Statistics for Data Science · Design of Algorithms · Machine Learning & Advanced ML · Artificial Intelligence Techniques · Database Management · Operating Systems · Computer & Network Security · Big Data Analytics · Deep Learning · Natural Language Processing · Cloud Computing</sub>
+Other: Deloitte Australia Data Analytics sim (Forage), Standard Chartered Credit Analyst sim (Forage), NASSCOM EDA certificate.
 
 ---
 
-### **GitHub Analytics**
+### Stack
+
+- **Languages:** Python, C++, JavaScript, SQL
+- **ML & Data:** Scikit-Learn, NumPy, Pandas, PyTorch *(learning)*, NLP *(learning)*
+- **Backend & Infra:** FastAPI, PostgreSQL, Redis, Docker, AWS, Terraform, Linux, Git, Locust
+- **Coursework & Self-Study:** Statistics, Algorithms, DBMS, ML, OS, Computer Security, Big Data, Deep Learning, NLP, Cloud Computing, OS Concurrency
+
+---
+
+### GitHub
 
 <div align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=strikerAmish&show_icons=true&hide_rank=true&bg_color=0b0d1b&title_color=f59e0b&icon_color=fb7185&text_color=e2d9f3&border_color=312046&border_radius=12" height="165" alt="GitHub Stats" />
@@ -91,12 +85,10 @@ class AIMLEngineer:
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=strikerAmish&bg_color=0b0d1b&color=b4a7c7&line=f59e0b&point=fb7185&area=true&area_color=a78bfa&hide_border=true" width="100%" alt="Twilight Contribution Wave" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=strikerAmish&bg_color=0b0d1b&color=b4a7c7&line=f59e0b&point=fb7185&area=true&area_color=a78bfa&hide_border=true" width="100%" alt="Contribution Activity" />
 </div>
 
 ---
-
-### **Let's Connect**
 
 <div align="center">
 
@@ -108,10 +100,8 @@ class AIMLEngineer:
 
 </div>
 
----
+<br>
 
 <div align="center">
-
-<sub>_"Born to be a Scientist, forced to be an Engineer."_</sub>
-
+  <sub><em>"Born to be a Scientist, forced to be an Engineer."</em></sub>
 </div>
