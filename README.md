@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="./header-v6.svg" alt="Ravi Amish — Yogic · Mystic · Sādhaka" width="100%">
+  <img src="./header-v7.svg" alt="Ravi Amish — A Yogic, Mystic Coder | AI/ML Engineer" width="100%">
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Yogic-f59e0b?style=flat-square&labelColor=1b1530" alt="Yogic" />
-  <img src="https://img.shields.io/badge/Mystic-fb7185?style=flat-square&labelColor=1b1530" alt="Mystic" />
-  <img src="https://img.shields.io/badge/Sādhaka-a78bfa?style=flat-square&labelColor=1b1530" alt="Sadhaka" />
+  <img src="https://img.shields.io/badge/AI%2FML_Engineer-1b1530?style=flat-square&logo=pytorch&logoColor=f59e0b&labelColor=0b0d1b" alt="AI/ML Engineer" />
+  <img src="https://img.shields.io/badge/Yogic_·_Mystic_Coder-1b1530?style=flat-square&labelColor=0b0d1b&color=fb7185" alt="A Yogic, Mystic Coder" />
+  <img src="https://img.shields.io/badge/Sādhaka-1b1530?style=flat-square&labelColor=0b0d1b&color=a78bfa" alt="Sadhaka" />
 </div>
 
 ---
@@ -15,18 +15,18 @@
 ### **About Me**
 
 ```python
-class Engineer:
+class AIMLEngineer:
     def __init__(self):
         self.name = "Ravi Amish"
-        self.path = "Yogic · Mystic · Sādhaka"
-        self.craft = "Full-Stack | AI/ML | Systems & Concurrency"
+        self.vibe = "A yogic, mystic coder"
+        self.role = "AI/ML Engineer | Systems & Concurrency"
         self.email = "raviamish124@gmail.com"
         self.location = "Patna, India"
         self.currently = [
-            "Building FastAPI, Docker & AWS distributed systems",
-            "Diving into C++ & OS Concurrency",
+            "Training & serving production ML pipelines",
+            "Deep Learning, NLP & Big Data Analytics",
             "Benchmarking LLMs & high-throughput APIs",
-            "Solving DSA & quantitative probability puzzles",
+            "Diving into C++ & OS Concurrency",
         ]
 ```
 
@@ -50,25 +50,25 @@ class Engineer:
 
 ### **Experience**
 
-**Founder's Office Intern — Negentro AI (Inforavium Technologies Pvt. Ltd.)** · *Aug 2026 – Dec 2026 · Remote*
+**Founder's Office Intern — Negentro AI (Inforavium Technologies Pvt. Ltd.)** · *Aug 2026 – Present · Remote*
 - Benchmarked **PiyAPI** on **LongMemEval-S** (`91.4%–93.6%` accuracy @ `3,828` tokens, ~1/8th baseline budget) and **BEAM-10M** (`80.5%` pass rate).
 - Built a **Node.js burst load-testing harness** (`50–250 RPS`) verifying **`0` 5xx errors** and Free-tier quota enforcement.
 - Audited 940-line bilingual docs, resolved MCP tool-count mismatches, and deployed `negentro.tech` docs on Vercel.
-- Awarded **CEO Commendation** in the official Letter of Completion.
 
 <sub>**Credentials:** Deloitte Australia Data Analytics Simulation (Forage) · Standard Chartered Credit Analyst Simulation (Forage) · NASSCOM FutureSkills Prime EDA</sub>
 
 ---
 
-### **Curated Stack**
+### **Curated AI/ML Engineer Stack**
 
-| Layer | Technologies |
+| Domain | Technologies & Foundations |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Systems** *(Exploring)* | ![C++](https://img.shields.io/badge/C++-1b1530?style=flat-square&logo=cplusplus&logoColor=f59e0b) ![OS Concurrency](https://img.shields.io/badge/OS_Concurrency-1b1530?style=flat-square&logo=linux&logoColor=fb7185) |
-| **Backend & Data** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
-| **ML & Testing** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Locust](https://img.shields.io/badge/Locust-00A651?style=flat-square) |
-| **Cloud & Infra** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+| **AI / ML & Stats** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Statistics](https://img.shields.io/badge/Statistics_%26_Prob-1b1530?style=flat-square&color=f59e0b) |
+| **Deep Learning & NLP** *(Core Focus)* | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![NLP](https://img.shields.io/badge/NLP_%26_Transformers-1b1530?style=flat-square&color=fb7185) ![Big Data](https://img.shields.io/badge/Big_Data_Analytics-1b1530?style=flat-square&color=a78bfa) ![LLM Evals](https://img.shields.io/badge/LLM_Evaluation-1b1530?style=flat-square&color=f59e0b) |
+| **MLOps, Data & Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Locust](https://img.shields.io/badge/Locust-00A651?style=flat-square) |
+| **Systems & Core CS** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![OS Concurrency](https://img.shields.io/badge/OS_Concurrency-1b1530?style=flat-square&logo=linux&logoColor=fb7185) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+
+<sub>**Core Technical Foundations:** Statistics for Data Science · Design of Algorithms · Machine Learning & Advanced ML · Artificial Intelligence Techniques · Database Management · Operating Systems · Computer & Network Security · Big Data Analytics · Deep Learning · Natural Language Processing · Cloud Computing</sub>
 
 ---
 
@@ -83,10 +83,8 @@ class Engineer:
   <img src="https://streak-stats.demolab.com?user=strikerAmish&background=0b0d1b&border=312046&ring=fb7185&fire=f59e0b&currStreakNum=fff7ed&currStreakLabel=f59e0b&sideNums=e2d9f3&sideLabels=b4a7c7&dates=94a3b8&border_radius=12" height="165" alt="GitHub Streak" />
 </div>
 
-<br>
-
 <div align="center">
-  <img src="https://ghchart.rshah.org/39d353/strikerAmish" width="100%" alt="Ravi Amish GitHub Contribution Grid" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=strikerAmish&bg_color=0b0d1b&color=b4a7c7&line=f59e0b&point=fb7185&area=true&area_color=a78bfa&hide_border=true" width="100%" alt="Twilight Contribution Wave" />
 </div>
 
 ---
@@ -95,7 +93,7 @@ class Engineer:
 
 <div align="center">
 
-[![Instagram](https://ziadoua.github.io/m3-Markdown-Badges/badges/Instagram/instagram2.svg)](https://www.instagram.com/amishravi2519/)
+[![Instagram](https://ziadoua.github.io/m3-Markdown-Badges/badges/Instagram/instagram2.svg)](https://www.instagram.com/amsihravi2519/)
 [![LinkedIn](https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin2.svg)](https://www.linkedin.com/in/ravi-amish-2641a0390/)
 [![Gmail](https://ziadoua.github.io/m3-Markdown-Badges/badges/Gmail/gmail2.svg)](mailto:raviamish124@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/strikeramish/)
