@@ -34,7 +34,7 @@ class Engineer:
 
 | System / Engagement | Verified Metric | Stack / Method |
 | :--- | :--- | :--- |
-| **[RailSync](https://github.com/strikerAmish/Rail_Sync)** | **500 VUs · 2,500 req/min · 185ms P95 · 0% errors · 184s chaos recovery** | FastAPI, Redis fencing locks, PostgreSQL, S3 WORM, Terraform, Locust |
+| **[RailSync](https://github.com/strikerAmish/Rail_Sync)** ([Master](https://main.d12kwrarn1kk70.amplifyapp.com/) · [Field](https://main.d345g9d6zlrd5r.amplifyapp.com/)) | **500 VUs · 2,500 req/min · 185ms P95 · 0% errors · 184s chaos recovery** | FastAPI, Redis fencing locks, PostgreSQL, S3 WORM, Terraform, Locust |
 | **Negentro AI (PiyAPI Benchmarks)** | **91.4%–93.6%** on LongMemEval-S · **80.5%** on BEAM-10M · **50–250 RPS, 0 5xx** | Node.js load harness, eval auditing, ~1/8th baseline token budget |
 | **[Tech Journal PWA](https://arpita-tech-news.vercel.app/)** | **365-day offline-first PWA · OAuth 2.0 PKCE + RLS + VAPID Web Push** | Vanilla JS, Supabase Postgres, Edge Functions, bcrypt RPC, CSP |
 
@@ -44,7 +44,7 @@ class Engineer:
 
 | # | Project | Highlights | Tech Stack |
 | :---: | :--- | :--- | :--- |
-| **1** | **[RailSync](https://github.com/strikerAmish/Rail_Sync)** | Event-driven cloud coordination layer for Indian Railways (Nagpur Division) across 4 departments with an 11-stage FSM, Redis distributed fencing locks, S3 WORM SHA-256 audit ledger, and 500-VU Locust + SIGKILL chaos validation. | `FastAPI` `TypeScript` `React` `PostgreSQL` `Redis` `Docker` `Terraform` `AWS` |
+| **1** | **[RailSync](https://github.com/strikerAmish/Rail_Sync)**<br>[Master App](https://main.d12kwrarn1kk70.amplifyapp.com/) · [Field App](https://main.d345g9d6zlrd5r.amplifyapp.com/) | Event-driven cloud coordination layer for Indian Railways (Nagpur Division) across 4 departments with an 11-stage FSM, Redis distributed fencing locks, S3 WORM SHA-256 audit ledger, and 500-VU Locust + SIGKILL chaos validation. | `FastAPI` `TypeScript` `React` `PostgreSQL` `Redis` `Docker` `Terraform` `AWS` |
 | **2** | **[Tech Journal — 365-Day Learning PWA](https://arpita-tech-news.vercel.app/)** *(Private Repo)* | Offline-first installable PWA featuring 365 daily engineering lessons, rolling 3-day MCQ quizzes, Google OAuth 2.0 (PKCE `S256`), Supabase Postgres with Row-Level Security (RLS), VAPID Web Push Edge Functions, server-side bcrypt passcode RPC, Admin Portal & strict CSP headers. | `JavaScript` `PWA` `Supabase` `PostgreSQL` `RLS` `Web Push` `Vercel` |
 | **3** | **[NutriCart AI (HackIndia)](https://github.com/strikerAmish/openclaw-hackathon-hackindia-null-void)** | Budget-and-nutrition grocery optimizer combining **0/1 knapsack optimization**, KNN substitution recommendations, A–F nutritional grading, and Gemini AI 7-day zero-waste meal planning. | `Python` `Flask` `Gemini API` `Optimization` `Render` |
 | **4** | **[Mintlify Docs (Negentro AI)](https://github.com/strikerAmish/Mintlify-DOcs)** | Production documentation portal for `negentro.tech` ([Live Docs](https://docs-mintlify-eight.vercel.app)) — audited 940-line bilingual specs and fixed a 63-tool vs. 30-tool MCP server mismatch. | `Mintlify` `Markdown` `MCP` `Vercel` |
@@ -97,8 +97,8 @@ class Engineer:
 ### **GitHub Analytics**
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=strikerAmish&show_icons=true&theme=transparent&hide_border=true" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=strikerAmish&layout=compact&theme=transparent&hide_border=true" height="175" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=strikerAmish&show_icons=true&hide_rank=true&theme=transparent&hide_border=true" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=strikerAmish&layout=compact&theme=transparent&hide_border=true" height="160" alt="Top Languages" />
 </div>
 
 <div align="center">
