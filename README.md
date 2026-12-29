@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./header-v9.svg" alt="Ravi Amish — A Yogic, Mystic Coder" width="100%">
+  <img src="./header-v9.svg" alt="Ravi Amish — " width="100%">
 </div>
 
 <div align="center">
