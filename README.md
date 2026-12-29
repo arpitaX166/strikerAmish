@@ -1,11 +1,17 @@
 <div align="center">
-  <img src="./header-v7.svg" alt="Ravi Amish — A Yogic, Mystic Coder | AI/ML Engineer" width="100%">
+  <img src="./header-v8.svg" alt="Ravi Amish — A Yogic, Mystic Coder" width="100%">
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/AI%2FML_Engineer-1b1530?style=flat-square&logo=pytorch&logoColor=f59e0b&labelColor=0b0d1b" alt="AI/ML Engineer" />
-  <img src="https://img.shields.io/badge/Yogic_·_Mystic_Coder-1b1530?style=flat-square&labelColor=0b0d1b&color=fb7185" alt="A Yogic, Mystic Coder" />
-  <img src="https://img.shields.io/badge/Sādhaka-1b1530?style=flat-square&labelColor=0b0d1b&color=a78bfa" alt="Sadhaka" />
+  <img src="https://img.shields.io/badge/Yogic-e11d48?style=flat-square" alt="Yogic" />
+  <img src="https://img.shields.io/badge/Curious-e11d48?style=flat-square" alt="Curious" />
+  <img src="https://img.shields.io/badge/Coder-e11d48?style=flat-square" alt="Coder" />
+</div>
+
+<br>
+
+<div align="center">
+  <em>"Born to be a Scientist, forced to be an Engineer."</em>
 </div>
 
 ---
@@ -19,6 +25,7 @@ class AIMLEngineer:
     def __init__(self):
         self.name = "Ravi Amish"
         self.vibe = "A yogic, mystic coder"
+        self.origin = "Loved Physics, became an AI-ML engineer by accident"
         self.role = "AI/ML Engineer | Systems & Concurrency"
         self.email = "raviamish124@gmail.com"
         self.location = "Patna, India"
