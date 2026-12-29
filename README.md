@@ -1,8 +1,10 @@
 <div align="center">
-  <img src="./header-v2.svg" alt="Ravi Amish — IIT-P | Chemical Engineer" width="100%">
+  <img src="./header-v3.svg" alt="Ravi Amish — Chemical Engineer" width="100%">
 </div>
 
 ---
+
+<img align="right" width="340" src="./dev-mountains.jpg" alt="Developer coding in the mountains">
 
 ### **About Me**
 
@@ -10,9 +12,9 @@
 class Engineer:
     def __init__(self):
         self.name = "Ravi Amish"
-        self.institution = "IIT-P"
         self.discipline = "Chemical Engineer"
         self.role = "AI/ML | Data Science | Backend & Distributed Systems"
+        self.email = "raviamish124@gmail.com"
         self.location = "Patna, India"
         self.focus = [
             "Production ML & Statistical Modeling",
@@ -21,6 +23,10 @@ class Engineer:
             "DSA, Probability & Quantitative Problem Solving",
         ]
 ```
+
+**Reach out:** [raviamish124@gmail.com](mailto:raviamish124@gmail.com)
+
+<br clear="both">
 
 ---
 
