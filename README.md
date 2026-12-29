@@ -105,8 +105,10 @@ class Engineer:
   <img src="https://streak-stats.demolab.com?user=strikerAmish&theme=transparent&hide_border=true" alt="GitHub Streak" />
 </div>
 
+### **Contribution Grid**
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=strikerAmish&bg_color=0d1117&color=94a3b8&line=38bdf8&point=34d399&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://ghchart.rshah.org/39d353/strikerAmish" width="100%" alt="Ravi Amish GitHub Contribution Grid" />
 </div>
 
 ---
