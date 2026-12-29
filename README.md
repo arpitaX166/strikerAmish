@@ -1,17 +1,16 @@
 <div align="center">
-  <img src="./header-v4.svg" alt="Ravi Amish — Chemical Engineer | Full-Stack, AI/ML &amp; Systems" width="100%">
+  <img src="./header-v5.svg" alt="Ravi Amish — Chemical Engineer | Full-Stack, AI/ML &amp; Systems" width="100%">
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Latency_P95-185ms_@_500_VUs-0f172a?style=flat-square&logo=speedtest&logoColor=38bdf8&labelColor=090d16" alt="P95 Latency" />
-  <img src="https://img.shields.io/badge/LongMemEval--S-91.4%25–93.6%25-0f172a?style=flat-square&logo=benchmark&logoColor=34d399&labelColor=090d16" alt="LongMemEval-S" />
-  <img src="https://img.shields.io/badge/Load_Test-0_5xx_@_250_RPS-0f172a?style=flat-square&logo=checkmarx&logoColor=818cf8&labelColor=090d16" alt="Load Test" />
-  <img src="https://img.shields.io/badge/Discipline-Chemical_Engineer-0f172a?style=flat-square&logo=atom&logoColor=38bdf8&labelColor=090d16" alt="Chemical Engineer" />
+  <img src="https://img.shields.io/badge/LongMemEval--S-91.4%25–93.6%25-1b1530?style=flat-square&logo=benchmark&logoColor=f59e0b&labelColor=0b0d1b" alt="LongMemEval-S" />
+  <img src="https://img.shields.io/badge/Load_Test-0_5xx_@_250_RPS-1b1530?style=flat-square&logo=checkmarx&logoColor=fb7185&labelColor=0b0d1b" alt="Load Test" />
+  <img src="https://img.shields.io/badge/Discipline-Chemical_Engineer-1b1530?style=flat-square&logo=atom&logoColor=a78bfa&labelColor=0b0d1b" alt="Chemical Engineer" />
 </div>
 
 ---
 
-<img align="right" width="320" src="./dev-mountains.jpg" alt="Coding in the mountains">
+<img align="right" width="320" src="./himalayas-card.svg" alt="Himalayan twilight silhouette">
 
 ### **About Me**
 
@@ -65,7 +64,7 @@ class Engineer:
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
 | **Backend & Data** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
 | **ML & Testing** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Locust](https://img.shields.io/badge/Locust-00A651?style=flat-square) |
 | **Cloud & Infra** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
