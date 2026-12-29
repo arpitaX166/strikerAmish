@@ -1,10 +1,8 @@
 <div align="center">
-  <img src="./banner.svg" alt="Ravi Amish Banner" width="100%">
+  <img src="./header.svg" alt="Ravi Amish Banner" width="100%">
 </div>
 
 ---
-
-<img align="right" width="360" src="https://user-images.githubusercontent.com/74038190/221352975-94759904-aa4c-4032-a8ab-b546efb9c478.gif" alt="coding illustration">
 
 ### **About Me**
 
@@ -28,8 +26,6 @@ class Engineer:
             "solving": "DSA (LeetCode/Codeforces) & Probability Puzzles",
         }
 ```
-
-<br clear="both">
 
 ---
 
@@ -122,14 +118,10 @@ class Engineer:
 
 ---
 
-### **Contributions Pacman**
+### **Contribution Activity**
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strikerAmish/strikerAmish/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/strikerAmish/strikerAmish/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/output/pacman-contribution-graph.svg">
-  </picture>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=strikerAmish&bg_color=0d1117&color=94a3b8&line=38bdf8&point=34d399&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 </div>
 
 ---
@@ -142,7 +134,7 @@ class Engineer:
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raviamish124@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/strikeramish/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/strikeramish)
-[![Portfolio](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/strikerAmish)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/strikerAmish)
 
 </div>
 
@@ -153,7 +145,5 @@ class Engineer:
 _"Building reliable systems & turning data into signal."_
 
 ![Profile Views](https://komarev.com/ghpvc/?username=strikerAmish&label=Profile%20Views&color=38bdf8&style=for-the-badge)
-
-**Thanks for visiting! Star my repos if you find them helpful.**
 
 </div>
