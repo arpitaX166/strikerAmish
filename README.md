@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="./header-v5.svg" alt="Ravi Amish — Chemical Engineer | Full-Stack, AI/ML &amp; Systems" width="100%">
+  <img src="./header-v6.svg" alt="Ravi Amish — Yogic · Mystic · Sādhaka" width="100%">
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/LongMemEval--S-91.4%25–93.6%25-1b1530?style=flat-square&logo=benchmark&logoColor=f59e0b&labelColor=0b0d1b" alt="LongMemEval-S" />
-  <img src="https://img.shields.io/badge/Load_Test-0_5xx_@_250_RPS-1b1530?style=flat-square&logo=checkmarx&logoColor=fb7185&labelColor=0b0d1b" alt="Load Test" />
-  <img src="https://img.shields.io/badge/Discipline-Chemical_Engineer-1b1530?style=flat-square&logo=atom&logoColor=a78bfa&labelColor=0b0d1b" alt="Chemical Engineer" />
+  <img src="https://img.shields.io/badge/Yogic-f59e0b?style=flat-square&labelColor=1b1530" alt="Yogic" />
+  <img src="https://img.shields.io/badge/Mystic-fb7185?style=flat-square&labelColor=1b1530" alt="Mystic" />
+  <img src="https://img.shields.io/badge/Sādhaka-a78bfa?style=flat-square&labelColor=1b1530" alt="Sadhaka" />
 </div>
 
 ---
 
-<img align="right" width="320" src="./himalayas-card.svg" alt="Himalayan twilight silhouette">
+<img align="right" width="330" src="./ravi-mountains-v2.jpg" alt="Ravi Amish coding in the mountains">
 
 ### **About Me**
 
@@ -18,14 +18,14 @@
 class Engineer:
     def __init__(self):
         self.name = "Ravi Amish"
-        self.discipline = "Chemical Engineer"
-        self.craft = "Full-Stack | AI/ML | Distributed Systems"
+        self.path = "Yogic · Mystic · Sādhaka"
+        self.craft = "Full-Stack | AI/ML | Systems & Concurrency"
         self.email = "raviamish124@gmail.com"
         self.location = "Patna, India"
         self.currently = [
-            "Shipping production FastAPI & AWS infrastructure",
+            "Building FastAPI, Docker & AWS distributed systems",
+            "Diving into C++ & OS Concurrency",
             "Benchmarking LLMs & high-throughput APIs",
-            "Exploring PyTorch, NLP & OS Concurrency",
             "Solving DSA & quantitative probability puzzles",
         ]
 ```
@@ -65,6 +65,7 @@ class Engineer:
 | Layer | Technologies |
 | :--- | :--- |
 | **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Systems** *(Exploring)* | ![C++](https://img.shields.io/badge/C++-1b1530?style=flat-square&logo=cplusplus&logoColor=f59e0b) ![OS Concurrency](https://img.shields.io/badge/OS_Concurrency-1b1530?style=flat-square&logo=linux&logoColor=fb7185) |
 | **Backend & Data** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
 | **ML & Testing** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Locust](https://img.shields.io/badge/Locust-00A651?style=flat-square) |
 | **Cloud & Infra** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
@@ -74,13 +75,15 @@ class Engineer:
 ### **GitHub Analytics**
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=strikerAmish&show_icons=true&hide_rank=true&theme=transparent&hide_border=true" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=strikerAmish&layout=compact&theme=transparent&hide_border=true" height="160" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=strikerAmish&show_icons=true&hide_rank=true&bg_color=0b0d1b&title_color=f59e0b&icon_color=fb7185&text_color=e2d9f3&border_color=312046&border_radius=12" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=strikerAmish&layout=compact&bg_color=0b0d1b&title_color=f59e0b&text_color=e2d9f3&border_color=312046&border_radius=12" height="165" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=strikerAmish&theme=transparent&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=strikerAmish&background=0b0d1b&border=312046&ring=fb7185&fire=f59e0b&currStreakNum=fff7ed&currStreakLabel=f59e0b&sideNums=e2d9f3&sideLabels=b4a7c7&dates=94a3b8&border_radius=12" height="165" alt="GitHub Streak" />
 </div>
+
+<br>
 
 <div align="center">
   <img src="https://ghchart.rshah.org/39d353/strikerAmish" width="100%" alt="Ravi Amish GitHub Contribution Grid" />
@@ -104,6 +107,6 @@ class Engineer:
 
 <div align="center">
 
-<sub>_"Building reliable systems & turning data into signal."_</sub>
+<sub>_"Stillness within, rigor in code."_</sub>
 
 </div>
