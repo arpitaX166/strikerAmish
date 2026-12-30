@@ -87,7 +87,7 @@ Other: Deloitte Australia Data Analytics sim (Forage), Standard Chartered Credit
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=strikerAmish&bg_color=0b0d1b&color=b4a7c7&line=f59e0b&point=fb7185&area=true&area_color=a78bfa&hide_border=true" width="100%" alt="Contribution Activity" />
+  <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/profile-3d.svg" width="100%" alt="3D Contribution City" />
 </div>
 
 ---
