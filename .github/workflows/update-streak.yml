@@ -15,13 +15,13 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v4
 
-      - name: Generate Contribution Mountain Range
+      - name: Generate Contribution Mountain Range (all years)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
         run: |
           mkdir -p /tmp/stats-cache
-          python3 scripts/generate_mountains.py --output /tmp/stats-cache/contribution-mountains.svg
+          python3 scripts/generate_mountains.py --all-years --start-year 2024 --out-dir /tmp/stats-cache
 
       - name: Fetch fresh streak card
         run: |
@@ -36,7 +36,7 @@ jobs:
           git init -b stats-cache
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add streak.svg contribution-mountains.svg
+          git add *.svg
           git commit -m "Update profile visuals"
           git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           git push --force origin stats-cache
