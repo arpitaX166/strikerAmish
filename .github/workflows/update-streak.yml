@@ -15,21 +15,20 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v4
 
-      - name: Generate 3D Isometric Contribution City
-        uses: yoshi389111/github-profile-3d-contrib@latest
+      - name: Generate Contribution Mountain Range
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-
-      - name: Fetch fresh streak card & stage assets
+          GITHUB_USERNAME: ${{ github.repository_owner }}
         run: |
           mkdir -p /tmp/stats-cache
+          python3 scripts/generate_mountains.py --output /tmp/stats-cache/contribution-mountains.svg
+
+      - name: Fetch fresh streak card
+        run: |
           TS=$(date +%s)
           URL="https://streak-stats.demolab.com?user=strikerAmish&background=0b0d1b&border=312046&ring=fb7185&fire=f59e0b&currStreakNum=fff7ed&currStreakLabel=f59e0b&sideNums=e2d9f3&sideLabels=b4a7c7&dates=94a3b8&border_radius=12&timezone=Asia/Kolkata&cb=${TS}"
           curl -fsSL "$URL" -o /tmp/stats-cache/streak.svg
           grep -q "<svg" /tmp/stats-cache/streak.svg
-          cp profile-3d-contrib/profile-night-view.svg /tmp/stats-cache/profile-3d.svg
-          cp profile-3d-contrib/profile-night-rainbow.svg /tmp/stats-cache/profile-night-rainbow.svg
 
       - name: Publish to stats-cache branch
         run: |
@@ -37,7 +36,7 @@ jobs:
           git init -b stats-cache
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add streak.svg profile-3d.svg profile-night-rainbow.svg
+          git add streak.svg contribution-mountains.svg
           git commit -m "Update profile visuals"
           git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           git push --force origin stats-cache
