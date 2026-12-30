@@ -88,6 +88,12 @@ Other: Deloitte Australia Data Analytics sim (Forage), Standard Chartered Credit
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/contribution-mountains.svg" width="100%" alt="Contribution Mountain Range" />
+  <br>
+  <sub>
+    <a href="https://github.com/strikerAmish/strikerAmish/blob/stats-cache/contribution-mountains-2024.svg"><img src="https://img.shields.io/badge/2024-1b1530?style=flat-square" alt="2024" /></a>
+    <a href="https://github.com/strikerAmish/strikerAmish/blob/stats-cache/contribution-mountains-2025.svg"><img src="https://img.shields.io/badge/2025-1b1530?style=flat-square" alt="2025" /></a>
+    <a href="https://github.com/strikerAmish/strikerAmish/blob/stats-cache/contribution-mountains-2026.svg"><img src="https://img.shields.io/badge/2026-f59e0b?style=flat-square" alt="2026" /></a>
+  </sub>
 </div>
 
 ---
