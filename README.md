@@ -83,7 +83,7 @@ Other: Deloitte Australia Data Analytics sim (Forage), Standard Chartered Credit
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=strikerAmish&background=0b0d1b&border=312046&ring=fb7185&fire=f59e0b&currStreakNum=fff7ed&currStreakLabel=f59e0b&sideNums=e2d9f3&sideLabels=b4a7c7&dates=94a3b8&border_radius=12" height="165" alt="GitHub Streak" />
+  <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/streak.svg" height="165" alt="GitHub Streak" />
 </div>
 
 <div align="center">
