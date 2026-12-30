@@ -505,12 +505,12 @@ def generate_svg(cal_data: dict, username: str, year: int) -> str:
 
     moon_cx = LEFT_MARGIN + usable_w / 2
     moon_cy = 72
+    # Clean Header
     subtitle = (
         f"{total} contributions in {year} · {streak}-day streak"
         if streak > 0
         else f"{total} contributions in {year}"
     )
-    peak_right = f'{peak_month["label"]} · {peak_month["count"]}' if raw_max > 0 else "No activity"
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="100%" role="img" aria-label="{username}'s {year} Snowy Contribution Mountain Range">
   <defs>
@@ -609,9 +609,6 @@ def generate_svg(cal_data: dict, username: str, year: int) -> str:
     <!-- Clean Header -->
     <text x="{LEFT_MARGIN}" y="30" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#fde68a">Alpine Contributions · {year}</text>
     <text x="{LEFT_MARGIN}" y="47" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.2" fill="#e2d9f3" opacity="0.86">{subtitle}</text>
-
-    <text x="{WIDTH - RIGHT_MARGIN}" y="30" text-anchor="end" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="10" fill="#b4a7c7">Highest Summit</text>
-    <text x="{WIDTH - RIGHT_MARGIN}" y="47" text-anchor="end" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#fff7ed">{peak_right}</text>
   </g>
 
   <!-- Card Border -->
@@ -621,12 +618,58 @@ def generate_svg(cal_data: dict, username: str, year: int) -> str:
     return svg
 
 
+def render_readme_block(username: str, current_year: int, start_year: int) -> str:
+    """Build the inline README block (current year visible + in-place <details> toggles for past years)."""
+    base = f"https://raw.githubusercontent.com/{username}/{username}/stats-cache"
+    lines = [
+        "<!-- ALPINE-YEARS-START -->",
+        '<div align="center">',
+        f'  <img src="{base}/contribution-mountains.svg" width="100%" alt="{current_year} Contribution Mountain Range" />',
+        "</div>",
+    ]
+    past_years = list(range(current_year - 1, start_year - 1, -1))
+    if past_years:
+        lines.append("")
+        for yr in past_years:
+            lines.extend([
+                "<details>",
+                f"  <summary><strong>🏔️ {yr}</strong></summary>",
+                "  <br>",
+                '  <div align="center">',
+                f'    <img src="{base}/contribution-mountains-{yr}.svg" width="100%" alt="{yr} Contribution Mountain Range" />',
+                "  </div>",
+                "</details>",
+            ])
+    lines.append("<!-- ALPINE-YEARS-END -->")
+    return "\n".join(lines)
+
+
+def update_readme_years(readme_path: str, username: str, current_year: int, start_year: int) -> bool:
+    """Replace the block between ALPINE-YEARS markers if changed. Returns True if file updated."""
+    with open(readme_path, "r", encoding="utf-8") as f:
+        text = f.read()
+    start_marker = "<!-- ALPINE-YEARS-START -->"
+    end_marker = "<!-- ALPINE-YEARS-END -->"
+    if start_marker not in text or end_marker not in text:
+        return False
+    s_idx = text.index(start_marker)
+    e_idx = text.index(end_marker) + len(end_marker)
+    new_block = render_readme_block(username, current_year, start_year)
+    updated = text[:s_idx] + new_block + text[e_idx:]
+    if updated == text:
+        return False
+    with open(readme_path, "w", encoding="utf-8") as f:
+        f.write(updated)
+    return True
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--username", default=os.environ.get("GITHUB_USERNAME", "strikerAmish"))
     parser.add_argument("--year", type=int, default=None, help="Calendar year to render (defaults to current year)")
     parser.add_argument("--start-year", type=int, default=2024, help="First year for --all-years")
     parser.add_argument("--all-years", action="store_true", help="Generate SVGs for every year from --start-year through current year")
+    parser.add_argument("--update-readme", default=None, help="Path to README.md to auto-update year toggles between markers")
     parser.add_argument("--input", help="Optional local GraphQL JSON file instead of API fetch")
     parser.add_argument("--output", default="contribution-mountains.svg")
     parser.add_argument("--out-dir", default=".")
@@ -661,6 +704,9 @@ def main() -> None:
                 with open(latest_path, "w", encoding="utf-8") as f:
                     f.write(svg)
                 print(f"Wrote {latest_path} ({len(svg)} bytes)")
+        if args.update_readme:
+            changed = update_readme_years(args.update_readme, args.username, current_year, args.start_year)
+            print(f"README year toggles updated: {changed}")
     else:
         yr = args.year or current_year
         cal_data = fetch_calendar(args.username, token, year=yr)

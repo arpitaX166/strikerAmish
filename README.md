@@ -86,27 +86,26 @@ Other: Deloitte Australia Data Analytics sim (Forage), Standard Chartered Credit
   <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/streak.svg" height="165" alt="GitHub Streak" />
 </div>
 
+<!-- ALPINE-YEARS-START -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/contribution-mountains.svg" width="100%" alt="2026 Contribution Mountain Range" />
 </div>
 
 <details>
-  <summary><strong>🏔️ Switch Year (2025 · 2024)</strong></summary>
+  <summary><strong>🏔️ 2025</strong></summary>
   <br>
   <div align="center">
-    <a href="https://github.com/strikerAmish/strikerAmish/blob/stats-cache/contribution-mountains-2025.svg"><img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/contribution-mountains-2025.svg" width="100%" alt="2025 Contribution Mountain Range" /></a>
-    <br><br>
-    <a href="https://github.com/strikerAmish/strikerAmish/blob/stats-cache/contribution-mountains-2024.svg"><img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/contribution-mountains-2024.svg" width="100%" alt="2024 Contribution Mountain Range" /></a>
+    <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/contribution-mountains-2025.svg" width="100%" alt="2025 Contribution Mountain Range" />
   </div>
 </details>
-
-<div align="center">
-  <sub>
-    <a href="https://github.com/strikerAmish/strikerAmish/blob/stats-cache/contribution-mountains-2024.svg"><img src="https://img.shields.io/badge/2024-1b1530?style=flat-square" alt="2024" /></a>
-    <a href="https://github.com/strikerAmish/strikerAmish/blob/stats-cache/contribution-mountains-2025.svg"><img src="https://img.shields.io/badge/2025-1b1530?style=flat-square" alt="2025" /></a>
-    <a href="https://github.com/strikerAmish/strikerAmish/blob/stats-cache/contribution-mountains-2026.svg"><img src="https://img.shields.io/badge/2026-f59e0b?style=flat-square" alt="2026" /></a>
-  </sub>
-</div>
+<details>
+  <summary><strong>🏔️ 2024</strong></summary>
+  <br>
+  <div align="center">
+    <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/contribution-mountains-2024.svg" width="100%" alt="2024 Contribution Mountain Range" />
+  </div>
+</details>
+<!-- ALPINE-YEARS-END -->
 
 ---
 
