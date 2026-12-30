@@ -15,13 +15,23 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v4
 
-      - name: Generate Contribution Mountain Range (all years)
+      - name: Generate Contribution Mountain Range (all years) & update README if new year
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
         run: |
           mkdir -p /tmp/stats-cache
-          python3 scripts/generate_mountains.py --all-years --start-year 2024 --out-dir /tmp/stats-cache
+          python3 scripts/generate_mountains.py --all-years --start-year 2024 --out-dir /tmp/stats-cache --update-readme README.md
+
+      - name: Commit README only when year rolls over
+        run: |
+          if ! git diff --quiet README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "Archive previous year in Alpine Contributions toggles"
+            git push
+          fi
 
       - name: Fetch fresh streak card
         run: |
