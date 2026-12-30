@@ -45,8 +45,8 @@ Location: Patna, India
 3. **[NutriCart AI](https://github.com/strikerAmish/openclaw-hackathon-hackindia-null-void)** *(HackIndia)*  
    Grocery planner that picks food combinations within a budget using knapsack optimization, KNN swaps, and Gemini API for weekly meal ideas. Python, Flask, Render.
 
-4. **[Mintlify Docs](https://github.com/strikerAmish/Mintlify-DOcs)** ([live](https://docs-mintlify-eight.vercel.app))  
-   Docs site for `negentro.tech` deployed on Vercel. Audited bilingual markdown pages and fixed mismatched tool counts in the MCP docs.
+4. **[PiyAPI Developer Docs & Eval Hub](https://github.com/Negentro-ai/Piyapi)** ([Benchmarks](https://github.com/Negentro-ai/piyapi-benchmarks) · [Docs Site](https://docs-mintlify-eight.vercel.app))  
+   Top contributor (55 commits) on the public PiyAPI developer repo for [Negentro AI](https://www.negentro.tech). Built and maintained bilingual docs (`README.md` / `README.zh-CN.md`), evaluation harness docs (`eval_harness/README.md`), benchmark reports ([BEAM](https://github.com/Negentro-ai/Piyapi/blob/main/reports/BEAM.md) · [LongMemEval-S](https://github.com/Negentro-ai/Piyapi/blob/main/reports/longmem.md)), Python/TS SDK quickstarts, `AGENTS.md`, and `.github/` governance files. *(Core engine is proprietary.)*
 
 5. **[My Study Dashboard](https://github.com/strikerAmish/moderndashboard)**  
    Small HTML/CSS/JS dashboard with a study timer, task list (`localStorage`), weather widget, and basic charts.
@@ -56,9 +56,10 @@ Location: Patna, India
 ### Work
 
 **Founder's Office Intern, Negentro AI** (Aug 2026 – Present, remote)
-- Ran PiyAPI benchmark evals on LongMemEval-S and BEAM-10M and checked failure cases manually.
-- Wrote a small Node.js load-testing script (50–250 RPS) to verify error rates and free-tier rate limits.
-- Reviewed bilingual docs and deployed the Mintlify docs site on Vercel.
+- Contributed **55 commits** to the public [`Negentro-ai/Piyapi`](https://github.com/Negentro-ai/Piyapi) repo: bilingual EN/ZH docs, `eval_harness/README.md`, Python/TypeScript SDK quickstarts, `AGENTS.md`, and CI/issue/release templates.
+- Worked on PiyAPI benchmark evaluation & reporting across LongMemEval-S (500q) and BEAM-1M/10M (900q), checking failure cases manually and linking published reports to [`Negentro-ai/piyapi-benchmarks`](https://github.com/Negentro-ai/piyapi-benchmarks).
+- Wrote a Node.js load-testing script (50–250 RPS) to verify error rates and free-tier rate limits.
+- Built and deployed the static Negentro docs preview on Vercel ([`Mintlify-DOcs`](https://github.com/strikerAmish/Mintlify-DOcs) · [live](https://docs-mintlify-eight.vercel.app)) with strict source-grounding rules (`rules.md`).
 
 Other: Deloitte Australia Data Analytics sim (Forage), Standard Chartered Credit Analyst sim (Forage), NASSCOM EDA certificate.
 
